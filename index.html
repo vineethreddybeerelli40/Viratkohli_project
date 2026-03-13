@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Virat Kohli Profile</title>
+
+<style>
+
+/* CSS VARIABLES */
+
+:root{
+--main:#22c55e;
+--bg-dark:#111;
+--text:white;
+}
+
+.light{
+--bg-dark:white;
+--text:black;
+}
+
+/* GLOBAL */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--bg-dark);
+color:var(--text);
+}
+
+/* NAVBAR */
+
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(20px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+.menu a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+.menu a:hover{
+color:var(--main);
+}
+
+.theme-btn{
+padding:6px 15px;
+background:var(--main);
+border:none;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* SECTIONS */
+
+.section{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:120px 20px 60px;
+background-size:cover;
+background-position:center;
+position:relative;
+}
+
+.section::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.55);
+}
+
+.content{
+position:relative;
+max-width:1000px;
+}
+
+h1{
+font-size:48px;
+margin-bottom:15px;
+}
+
+/* BACKGROUNDS */
+
+.home{background-image:url("https://i.cdn.newsbytesapp.com/images/l20920251206101436.jpeg");}
+.about{background-image:url("https://www.royalchallengers.com/PRRCB01/public/styles/1061x767_landscape/public/2025-05/GettyImages-2186593184.jpg");}
+.career{background-image:url("https://media.telanganatoday.com/wp-content/uploads/2025/06/Virat.jpg");}
+.records{background-image:url("https://cdn.britannica.com/48/252748-050-C514EFDB/Virat-Kohli-India-celebrates-50th-century-Cricket-November-15-2023.jpg");}
+
+/* GRID CARDS */
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.card{
+background:rgba(0,0,0,0.6);
+padding:20px;
+border-radius:10px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:lightblue;
+color:black;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:10px 25px;
+background:var(--main);
+text-decoration:none;
+color:white;
+border-radius:5px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+/* GALLERY FLEX */
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+justify-content:center;
+margin-top:30px;
+}
+
+.gallery img{
+width:250px;
+border-radius:10px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.1);
+}
+
+/* TABLE */
+
+table{
+width:100%;
+margin-top:30px;
+border-collapse:collapse;
+}
+
+table th,table td{
+border:1px solid white;
+padding:10px;
+}
+
+table th{
+background:var(--main);
+}
+
+/* FORM */
+
+form{
+margin-top:30px;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+input,textarea{
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+button{
+padding:10px;
+background:var(--main);
+border:none;
+cursor:pointer;
+}
+
+/* VIDEO */
+
+video{
+width:80%;
+margin-top:20px;
+border-radius:10px;
+}
+
+/* FOOTER */
+
+footer{
+background:black;
+text-align:center;
+padding:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+}
+
+.menu{
+margin-top:10px;
+}
+
+h1{
+font-size:32px;
+}
+
+.gallery img{
+width:90%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">VIRAT KOHLI</div>
+
+<div class="menu">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#career">Career</a>
+<a href="#stats">Stats</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</div>
+
+<button class="theme-btn" onclick="toggleTheme()">Theme</button>
+
+</nav>
+
+
+<!-- HOME -->
+
+<section id="home" class="section home">
+
+<div class="content">
+
+<h1>Virat Kohli</h1>
+<p>Indian International Cricketer</p>
+
+<a href="#about" class="btn">Explore Profile</a>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about" class="section about">
+
+<div class="content">
+
+<h1>About</h1>
+
+<div class="container">
+
+<div class="card">
+<h3>Date of Birth</h3>
+<p>5 November 1988</p>
+</div>
+
+<div class="card">
+<h3>Birthplace</h3>
+<p>Delhi, India</p>
+</div>
+
+<div class="card">
+<h3>Role</h3>
+<p>Top Order Batsman</p>
+</div>
+
+<div class="card">
+<h3>IPL Team</h3>
+<p>Royal Challengers Bengaluru</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CAREER -->
+
+<section id="career" class="section career">
+
+<div class="content">
+
+<h1>Career</h1>
+
+<div class="container">
+
+<div class="card">ODI Debut 2008 vs Sri Lanka</div>
+<div class="card">Test Debut 2011 vs West Indies</div>
+<div class="card">T20 Debut 2010 vs Zimbabwe</div>
+<div class="card">U19 World Cup Winning Captain</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TABLE STATS -->
+
+<section id="stats" class="section records">
+
+<div class="content">
+
+<h1>Career Stats</h1>
+
+<table>
+
+<tr>
+<th>Format</th>
+<th>Matches</th>
+<th>Runs</th>
+<th>Centuries</th>
+</tr>
+
+<tr>
+<td>Test</td>
+<td>113</td>
+<td>8848</td>
+<td>29</td>
+</tr>
+
+<tr>
+<td>ODI</td>
+<td>292</td>
+<td>13848</td>
+<td>50</td>
+</tr>
+
+<tr>
+<td>T20I</td>
+<td>117</td>
+<td>4037</td>
+<td>1</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section id="gallery" class="section">
+
+<div class="content">
+
+<h1>Gallery</h1>
+
+<div class="gallery">
+
+<img src="https://static.toiimg.com/thumb/msid-121615492,width-1280,height-720,resizemode-4/121615492.jpg">
+<img src="https://imgk.timesnownews.com/story/1542697236-Kohli-roar-AP.jpg">
+<img src="https://static.india.com/wp-content/uploads/2023/08/Collage-Maker-18-Aug-2023-07-59-AM-2395.jpg">
+
+</div>
+
+<video controls>
+<source src="https://cdn.pixabay.com/video/2023/04/06/158608-815978343_large.mp4" type="video/mp4">
+</video>
+
+</div>
+
+</section>
+
+
+<!-- FORM -->
+
+<section id="contact" class="section">
+
+<div class="content">
+
+<h1>Fan Message</h1>
+
+<form onsubmit="submitForm(event)">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email" required>
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">Send</button>
+
+</form>
+
+<p id="msg"></p>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 Virat Kohli Profile Website</p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function toggleTheme(){
+
+document.body.classList.toggle("light");
+
+}
+
+function submitForm(e){
+
+e.preventDefault();
+
+document.getElementById("msg").innerText="Message Sent Successfully!";
+
+}
+
+</script>
+
+</body>
+</html>
